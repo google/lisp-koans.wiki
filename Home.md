@@ -69,4 +69,4 @@ The Common Lisp koans are based on the [Python Koans](https://github.com/gregmal
 Additionally, many of the tests are based on new material that is special
 to Common Lisp.
 
-**Note that the unit on threads uses an SBCL specific threading API.**
+**Note that the unit on threads requires Quicklisp.**
